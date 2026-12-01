@@ -768,42 +768,5 @@
             document.getElementById('about-modal')?.classList.add('hidden');
         }
     </script>
-<!-- Subtle Bottom-Left Contact Trigger -->
-<button 
-  onclick="toggleContact()" 
-  class="fixed bottom-6 left-6 z-40 text-[11px] uppercase tracking-[0.2em] text-white/75 hover:text-white transition drop-shadow">
-  Contact
-</button>
-
-<!-- Minimalist Contact Overlay -->
-<div id="contactModal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-md flex items-center justify-center p-6">
-  <div class="w-full max-w-xs text-center space-y-6 text-white">
-    <p class="text-xs uppercase tracking-[0.25em] text-white/60">Sainte Guapo — Inquiries</p>
-    
-    <div class="flex flex-col space-y-3 text-sm tracking-widest uppercase">
-      <a href="https://wa.me/256740508271" target="_blank" class="py-3 border border-white/20 hover:bg-white hover:text-black transition">
-        WhatsApp Direct
-      </a>
-      <a href="https://instagram.com/copguapo" target="_blank" class="py-3 border border-white/20 hover:bg-white hover:text-black transition">
-        Instagram
-      </a>
-      <a href="mailto:guapomerch@gmail.com" class="py-3 border border-white/20 hover:bg-white hover:text-black transition">
-        Email Us
-      </a>
-    </div>
-
-    <button onclick="toggleContact()" class="pt-4 text-[11px] uppercase tracking-[0.2em] text-white/50 hover:text-white">
-      Close [×]
-    </button>
-  </div>
-</div>
-
-<script>
-  function toggleContact() {
-    const modal = document.getElementById('contactModal');
-    modal.classList.toggle('hidden');
-  }
-</script>
-
 </body>
-</html>
+</html
