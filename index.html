@@ -310,13 +310,51 @@
 
                 <!-- Complete Action Button -->
                 <div class="pt-4">
-                    <a id="whatsapp-direct-link" href="https://wa.me/256700000000" target="_top" rel="noopener noreferrer" onclick="return handleWhatsAppClick(event)" class="w-full py-4 bg-emerald-600 text-white rounded-full text-xs uppercase tracking-[0.2em] font-bold flex items-center justify-center gap-2.5 cursor-pointer hover:bg-emerald-700 transition-colors shadow-lg">
+                    <a id="whatsapp-direct-link" href="https://wa.me/256740508271" target="_top" rel="noopener noreferrer" onclick="return handleWhatsAppClick(event)" class="w-full py-4 bg-emerald-600 text-white rounded-full text-xs uppercase tracking-[0.2em] font-bold flex items-center justify-center gap-2.5 cursor-pointer hover:bg-emerald-700 transition-colors shadow-lg">
                         Complete Via Whatsapp
                     </a>
                     <p class="text-[10px] text-neutral-400 text-center uppercase tracking-widest mt-3">By clicking complete, you confirm you have read our <button onclick="openPolicyModal(event)" class="impact-title text-sm tracking-wider text-neutral-900 hover:text-black underline cursor-pointer font-bold align-middle">POLICY</button>.</p>
                 </div>
             </div>
 
+                </script>
+<!-- Subtle Bottom-Left Contact Trigger -->
+<button 
+  onclick="toggleContact()" 
+  class="fixed bottom-6 left-6 z-40 text-[11px] uppercase tracking-[0.2em] text-white/75 hover:text-white transition drop-shadow">
+  Contact
+</button>
+
+<!-- Minimalist Contact Overlay -->
+<div id="contactModal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-md flex items-center justify-center p-6">
+  <div class="w-full max-w-xs text-center space-y-6 text-white">
+    <p class="text-xs uppercase tracking-[0.25em] text-white/60">Sainte Guapo — Inquiries</p>
+    
+    <div class="flex flex-col space-y-3 text-sm tracking-widest uppercase">
+      <a href="https://wa.me/256740508271" target="_blank" class="py-3 border border-white/20 hover:bg-white hover:text-black transition">
+        WhatsApp Direct
+      </a>
+      <a href="https://instagram.com/copguapo" target="_blank" class="py-3 border border-white/20 hover:bg-white hover:text-black transition">
+        Instagram
+      </a>
+      <a href="mailto:guapomerch@gmail.com" class="py-3 border border-white/20 hover:bg-white hover:text-black transition">
+        Email Us
+      </a>
+    </div>
+
+    <button onclick="toggleContact()" class="pt-4 text-[11px] uppercase tracking-[0.2em] text-white/50 hover:text-white">
+      Close [×]
+    </button>
+  </div>
+</div>
+
+<script>
+  function toggleContact() {
+    const modal = document.getElementById('contactModal');
+    modal.classList.toggle('hidden');
+  }
+        </script>
+            
             <!-- Right Column: Order Summary Side Panel -->
             <div class="md:col-span-5 bg-neutral-50/80 p-5 rounded-2xl border border-neutral-200/80 h-fit space-y-4">
                 <h3 class="text-[11px] uppercase tracking-[0.2em] font-bold text-neutral-900 pb-2.5 border-b border-neutral-200">Order Summary</h3>
